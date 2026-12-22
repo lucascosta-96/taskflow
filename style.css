@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --fundo: #0b1120;
+    --painel: #131c2e;
+    --cartao: #1b2740;
+    --borda: #293750;
+    --texto: #f1f5f9;
+    --texto-suave: #94a3b8;
+    --verde: #34d399;
+    --verde-escuro: #064e3b;
+    --vermelho: #fb7185;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 48px 20px;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: 'Inter', sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.cabecalho {
+    margin-bottom: 32px;
+}
+
+.etiqueta {
+    color: var(--verde);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin: 12px 0;
+    font-size: clamp(36px, 7vw, 52px);
+    letter-spacing: -2px;
+}
+
+h1 span {
+    color: var(--verde);
+}
+
+.cabecalho p,
+footer {
+    color: var(--texto-suave);
+}
+
+.painel {
+    padding: 28px;
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    background: var(--painel);
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.entrada {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    outline: none;
+    background: var(--fundo);
+    color: var(--texto);
+    font: inherit;
+}
+
+input:focus {
+    border-color: var(--verde);
+}
+
+button {
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--verde);
+    color: #06251b;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.indicador {
+    padding: 16px;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    background: var(--cartao);
+}
+
+.indicador span {
+    display: block;
+    color: var(--texto-suave);
+    font-size: 12px;
+}
+
+.indicador strong {
+    display: block;
+    margin-top: 8px;
+    font-size: 28px;
+}
+
+.lista-container h2 {
+    margin-bottom: 16px;
+    font-size: 18px;
+}
+
+#lista-tarefas {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+}
+
+.tarefa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    background: var(--cartao);
+}
+
+.tarefa input[type="checkbox"] {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--verde);
+    cursor: pointer;
+}
+
+.tarefa-texto {
+    flex: 1;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+}
+
+.tarefa.concluida .tarefa-texto {
+    color: var(--texto-suave);
+    text-decoration: line-through;
+}
+
+.botao-excluir {
+    padding: 8px 10px;
+    border: 1px solid var(--borda);
+    background: transparent;
+    color: var(--vermelho);
+    font-size: 12px;
+}
+
+#mensagem-vazia {
+    padding: 24px 8px;
+    color: var(--texto-suave);
+    text-align: center;
+    font-size: 14px;
+}
+
+footer {
+    padding: 22px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 28px 14px;
+    }
+
+    .painel {
+        padding: 18px;
+    }
+
+    .entrada {
+        flex-direction: column;
+    }
+
+    .entrada button {
+        width: 100%;
+    }
+
+    .resumo {
+        gap: 8px;
+    }
+
+    .indicador {
+        padding: 12px 9px;
+    }
+
+    .indicador span {
+        font-size: 10px;
+    }
+
+    .indicador strong {
+        font-size: 23px;
+    }
+}

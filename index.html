@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Minhas tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="app">
+        <header class="cabecalho">
+            <span class="etiqueta">ORGANIZAÇÃO PESSOAL</span>
+            <h1>TaskFlow<span>.</span></h1>
+            <p>Pequenos passos. Grandes resultados.</p>
+        </header>
+
+        <section class="painel">
+            <form id="form-tarefa">
+                <label for="campo-tarefa">O que você precisa fazer?</label>
+
+                <div class="entrada">
+                    <input type="text" id="campo-tarefa" placeholder="Ex.: Estudar JavaScript" maxlength="120"
+                        autocomplete="off">
+
+                    <button type="submit">+ Adicionar</button>
+                </div>
+            </form>
+
+            <div class="resumo">
+                <div class="indicador">
+                    <span>Total</span>
+                    <strong id="total-tarefas">0</strong>
+                </div>
+
+                <div class="indicador">
+                    <span>Pendentes</span>
+                    <strong id="tarefas-pendentes">0</strong>
+                </div>
+
+                <div class="indicador">
+                    <span>Concluídas</span>
+                    <strong id="tarefas-concluidas">0</strong>
+                </div>
+            </div>
+
+            <section class="lista-container">
+                <h2>Minha lista</h2>
+
+                <ul id="lista-tarefas"></ul>
+
+                <p id="mensagem-vazia">
+                    Nenhuma tarefa por aqui. Que tal começar?
+                </p>
+            </section>
+        </section>
+
+        <footer>
+            Seus dados ficam salvos neste navegador.
+        </footer>
+    </main>
+</body>
+
+</html>
